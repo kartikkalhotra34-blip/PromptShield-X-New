@@ -1,5 +1,6 @@
 """PromptShield X — AI Security Command Centre Dashboard."""
-
+import sys, pathlib
+sys.path.append(str(pathlib.Path(__file__).resolve().parent.parent))
 import json
 import sys
 from pathlib import Path
